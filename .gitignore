@@ -1,0 +1,37 @@
+# Model weights & checkpoints
+models/
+model/
+checkpoints/
+checkpoints_repro/
+outputs/
+*.safetensors
+*.bin
+*.pt
+
+# Large generated distillation & SFT datasets (regenerated via tools/distill & data/build_*.py)
+data/distill/
+data/distill_v2/
+data/sft_distill_train.jsonl
+data/sft_distill_v2_train.jsonl
+data/sft_gold_train.jsonl
+
+# Logs, eval outputs & caches
+logs/
+logs_repro/
+eval_outputs/
+*.log
+__pycache__/
+*.py[cod]
+.venv*/
+.DS_Store
+
+# LaTeX build artifacts
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc

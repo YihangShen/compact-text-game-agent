@@ -1,0 +1,454 @@
+% !TEX program = pdflatex
+\documentclass{article}
+\usepackage{iclr2025_conference,times}
+
+% Standard packages for figures, tables, math, and typography
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{url}
+
+% Optional: look for figures in report/figures/ first
+\graphicspath{{figures/}}
+\widowpenalty=10000
+\clubpenalty=10000
+\makeatletter
+\@beginparpenalty=10000
+\makeatother
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\captionsetup{skip=4pt}
+
+\title{From CoT Distillation to Bifurcation Step-DPO: Efficient Post-Training of Compact Text-Game Agents}
+
+\author{Yihang Shen (25303050263) \\
+Fudan University \\
+\texttt{yihangshen25@m.fudan.edu.cn}
+}
+
+% Keep \iclrfinalcopy uncommented so author names are visible and line numbers are hidden.
+\iclrfinalcopy
+
+\begin{document}
+
+\maketitle
+\lhead{PRML 2026 Final PJ}
+
+\begin{abstract}
+Training compact language models for 10-step multi-turn decision making is difficult.
+On TextWorldExpress Sorting and MapReader, Qwen3-4B averages only 38.4\% success without thinking, while its native thinking mode often truncates under a 512-token turn limit.
+We present a three-stage post-training pipeline that runs on a single RTX~4090 GPU with no external inference solvers.
+First, structured chain-of-thought (CoT) distillation compresses reasoning within budget and removes invalid actions.
+Second, two rounds of hard-example Group Relative Policy Optimization (GRPO) train on mined hard seeds together with easy anchor seeds.
+Third, bifurcation Step-DPO starts from GRPO-R2 and pairs self-generated passing and failing branches from GRPO-R1/R2 rollouts at their first diverging step, using offline rules to verify step optimality.
+This final stage takes 10 minutes of optimization on 799 training pairs (671 unique pairs, 2.7\% of SFT steps).
+Under greedy decoding, our final 4B policy reaches 99.90\% on dev1000, 99.85\% on holdout1000 (100.0\% MapReader), and 99.94\% across Hard-20K (181,683 steps, zero invalid actions).
+On zero-shot 4-hop MapReader (11-step budget), it reaches 94.50\% (+12.80 percentage points over GRPO-R2) with zero invalid actions.
+\end{abstract}
+
+\section{Introduction}
+Building compact language-model agents that act reliably over multiple turns is hard under tight compute and step budgets.
+In TextWorldExpress~\citep{jansen2023textworldexpress}, Sorting and MapReader require multi-unit arithmetic, spatial planning, and exact action formatting within 10 steps.
+Because 3-hop maps already require 9 optimal steps, the agent has almost no margin for error.
+Out of the box, Qwen3-4B~\citep{yang2025qwen3} averages only 38.4\% success without thinking.
+Enabling its native thinking mode under a 512-token limit hurts Sorting: verbose traces truncate before finishing, dropping dev100 Sorting accuracy from 29.0\% to 22.0\%.
+
+Single-stage training does not close this gap well.
+Action-only supervised fine-tuning (SFT) on gold trajectories lacks intermediate reasoning, takes extra map steps, and becomes unstable over long training.
+Distilling concise chain-of-thought (CoT) traces from a stronger teacher raises accuracy quickly, but uniform offline SFT saturates after 30\%--40\% of our 29,195 distilled step pairs and leaves tail failures on 3-hop paths and mixed-unit orders.
+Trajectory-level reinforcement learning such as GRPO~\citep{shao2024deepseekmath} improves hard cases, yet hits two bottlenecks near 99\% accuracy.
+Most rollout groups have zero reward variance, and assigning one episode reward to every turn blurs credit assignment by penalizing correct steps alongside a single mistake.
+
+To address these issues on one RTX~4090 (24GB) GPU, we build a three-stage post-training pipeline with no external solvers at inference time.
+First, structured CoT distillation cold-starts Qwen3-4B to fit reasoning within budget and remove invalid actions.
+Second, two rounds of hard-example GRPO train on mined hard entries with easy anchors to improve 3-hop planning and multi-unit sorting.
+Third, bifurcation Step-DPO~\citep{lai2024stepdpo} starts from GRPO-R2 and fixes local errors by pairing self-generated passing and failing rollout branches at their first diverging step under offline rule verification.
+
+Our main contributions are threefold:
+\begin{itemize}
+    \item \textbf{Lightweight three-stage post-training.} Combining structured CoT distillation, two-round hard-example GRPO, and bifurcation Step-DPO on one RTX~4090 improves Qwen3-4B to 99.90\% on dev1000 and 99.85\% on holdout1000 (100.0\% MapReader), cutting Hard-3K MapReader errors by 93.1\% over Distill~v2 (58 $\to$ 4) with no external inference tools.
+    \item \textbf{Data and compute efficiency.} Uniform offline SFT saturates early (10\%--40\% of 29K step pairs), whereas 799 targeted step-level training pairs (671 unique, 2.7\% of SFT steps, 10 minutes of optimization) cut Hard-3K MapReader failures by 84.6\% over GRPO-R2 and break the holdout1000 plateau.
+    \item \textbf{3-hop to 4-hop transfer.} Trained only within 3-hop (10-step) episodes, step-level bifurcation alignment transfers to longer maps: it solves 945 / 1,000 pure 4-hop episodes under an 11-step budget (94.50\%, vs.\ 81.70\% for GRPO-R2) with zero invalid actions, and reaches 99.88\% across 10,000 named 3-hop maps with zero overlap with visible SFT maps.
+\end{itemize}
+
+
+\section{Related Work}
+\paragraph{LLM Agents in Text Environments.}
+Interactive text games such as TextWorldExpress~\citep{jansen2023textworldexpress} offer fast, deterministic testbeds for multi-turn planning under partial observability.
+Earlier agent frameworks such as ReAct~\citep{yao2023react} and Reflexion~\citep{shinn2023reflexion} alternate reasoning traces with actions or verbal self-reflection, but usually rely on prompting large frontier models.
+To bring reasoning to smaller models, Chain-of-Thought prompting~\citep{wei2022chain} has been paired with rationale distillation~\citep{hsieh2023distilling}, showing that compact models trained on teacher rationales beat action-only imitation.
+Our Stage~1 follows this distillation setup to cold-start a 4B policy, but offline imitation alone still leaves tail failures under a 10-step limit.
+
+\paragraph{RLVR and Policy Optimization.}
+Reinforcement learning with verifiable rewards (RLVR) trains reasoning policies directly from objective task outcomes without a learned reward model.
+Unlike Proximal Policy Optimization (PPO; \citealp{schulman2017proximal}), which needs a separate value network, Group Relative Policy Optimization (GRPO; \citealp{shao2024deepseekmath}) normalizes rewards within sampled rollout groups.
+This lowers memory cost and powers reasoning models such as DeepSeek-R1~\citep{deepseekai2025deepseekr1}.
+In high-accuracy multi-turn tasks, however, uniform sampling produces many zero-variance groups, and broadcasting one terminal advantage across all turns blurs credit assignment.
+Stage~2 reduces sampling waste through two-round hard-example mining and motivates step-level alignment in Stage~3.
+
+\paragraph{Process Supervision and Step-Level Preference Alignment.}
+Prior work in math reasoning shows that step-level process supervision beats outcome-only feedback by isolating local errors~\citep{lightman2024lets}.
+Direct Preference Optimization (DPO; \citealp{rafailov2023direct}) aligns policies from preference pairs without a reward model, and adding a negative log-likelihood (NLL) term on preferred outputs keeps their probability from dropping during training~\citep{pang2024iterative}.
+Step-DPO~\citep{lai2024stepdpo} applies this to single-turn math by pairing the first wrong reasoning step with a corrected step.
+Our Stage~3 adapts bifurcation Step-DPO to multi-turn agents, pairing rule-verified passing and failing rollout branches at the same POMDP context to gain both in-distribution accuracy and 3-to-4-hop transfer from 799 training pairs (671 unique).
+
+
+\section{Method}
+\subsection{Problem Formulation and Harness Design}
+We study multi-turn decision making on two TextWorldExpress tasks~\citep{jansen2023textworldexpress}---Sorting and MapReader---under a 10-step limit ($T_{\max}=10$) with equal task weights.
+Sorting requires converting 3--5 items with mixed units (e.g., mg/g/kg, ml/l, mm/cm/m) and placing them into a box in ascending order.
+MapReader requires reading a text map, fetching a coin $d \le 3$ hops away, and returning it to the starting box.
+With one \texttt{read map} action, this takes $2d+3 \in \{5,7,9\}$ optimal steps (single-exit 1-hop rooms can skip map reading in 4 steps), leaving only one spare step on 3-hop episodes.
+Because each turn returns only a local observation, we model an episode as a finite-horizon POMDP.
+At step $t$, the context $s_t$ combines the task description, initial observation $o_0$, action--observation history $h_{t-1}$, and valid actions $\mathcal{A}_t$.
+From $s_t$, the policy $\pi_\theta$ outputs a reasoning trace $\tau_t$ inside \texttt{<think>...</think>} followed by an action $a_t$.
+We report success rate (SR), average steps on success (AvgSteps), and invalid action rate (IAR).
+
+To avoid train--test mismatch, SFT data building, RL rollouts, and evaluation all share the same synchronous batched harness.
+It runs a concurrent environment pool alongside HuggingFace or vLLM with prefix caching.
+At step $t$, the prompt builder always keeps $o_0$, because in MapReader the initial room exits disappear from local observations after \texttt{read map}.
+It drops past thoughts $\tau_{<t}$ from $h_{t-1}$ to cap context length and stop earlier reasoning slips from carrying forward.
+For Sorting, the prompt echoes only item names already confirmed by \texttt{"put ... in box"} in $h_{t-1}$, with no numerical parsing or comparison.
+During inference, a parser reads the first line after \texttt{</think>} (stripping optional \texttt{Action:} prefixes or quotes) and matches it case-insensitively against $\mathcal{A}_t$.
+If the output truncates before \texttt{</think>} or misses $\mathcal{A}_t$, the harness appends a static format reminder and allows up to two retries without stepping the environment; if retries still fail, the raw candidate goes to \texttt{env.step()} as an invalid action.
+Each episode resets history independently, sets \texttt{generateGoldPath=False}, uses no external solvers or lookahead, and keeps training (fold, seed) instances disjoint from evaluation.
+An episode ends upon task success ($\text{score}\ge 1.0$), environment \texttt{done}, or reaching $T_{\max}=10$ executed steps.
+
+\subsection{Stage 1: Trajectory Distillation and Data Cleaning}
+The untuned base model makes frequent invalid actions and rarely finishes tasks, so direct reinforcement learning (RL) makes little progress.
+Action-only gold trajectories also lack the intermediate steps needed for unit conversion and route planning.
+We therefore cold-start Stage~1 by distilling 2,000 trajectories per task from DeepSeek-V4.1-Flash (\texttt{deepseek-v4-1-flash-261017}) on separate training seeds (from 2,042 Sorting and 2,675 MapReader attempted seeds).
+We keep only episodes that finish in optimal steps without self-contradictory thoughts.
+An earlier run (Distill~v1, 29,187 steps) prompted each thought to stay within 40 words, which caused the teacher to skip conversion steps on multi-unit items.
+In Distill~v2, we raise this prompt target to 100 words and require explicit unit conversions, sorted orders, and map routes, producing 29,195 step-level pairs $(s_t, y_t)$ (15,900 Sorting and 13,295 MapReader) where $y_t = (\tau_t, a_t)$.
+
+We fine-tune Qwen3-4B~\citep{yang2025qwen3} for one epoch with LoRA~\citep{hu2022lora} ($r=16, \alpha=32$) across all linear layers, minimizing cross-entropy loss only on the target completion $y_t$ while masking $s_t$:
+\begin{equation}
+    \mathcal{L}_{\text{SFT}}(\theta) = -\mathbb{E}_{(s_t, y_t) \sim \mathcal{D}_{\text{SFT}}} \left[ \log \pi_\theta(y_t \mid s_t) \right].
+\end{equation}
+Stage~1 establishes valid formatting and baseline reasoning, but offline imitation still leaves rare errors on 3-hop paths and mixed-unit orders, motivating online RL in Stage~2.
+
+\subsection{Stage 2: Hard-Example GRPO}
+We next apply Group Relative Policy Optimization (GRPO)~\citep{shao2024deepseekmath} to the Stage~1 checkpoint using multi-turn environment feedback.
+Because the distilled model already solves most random seeds, uniform sampling often creates rollout groups where every episode succeeds, giving zero reward variance and no gradient.
+We therefore mine hard training seeds (indices $\ge 20{,}000$) in two steps.
+First, we filter for harder layouts (3-hop maps and 5-item mixed-unit sorting puzzles).
+Next, we run four rollouts per seed (temperature $0.8$) with the current policy to keep mixed-outcome or failing seeds, and add 60 easy anchor seeds (30 per task) to preserve simpler skills.
+We run two rounds: GRPO-R1 starts from Distill~v2 on a 492-entry pool (382 hard entries with repeats, 50 boundary, and 60 easy anchors), and GRPO-R2 re-mines with GRPO-R1 on a 576-entry pool (466 hard, 50 boundary, and 60 easy anchors).
+
+For each seed, we sample $G=4$ full episodes and compute a verifiable reward $R_i$.
+Successful episodes receive $1.0$ minus a step penalty ($\min(0.25, 0.03 \max(0, T_i - T^*))$ for executed steps $T_i$ and optimal steps $T^*$), while failures receive $0.2 \times \text{score}$ (or $-0.3$ if the environment score is negative).
+Every episode also subtracts $0.25$ per invalid action and $0.15$ per truncated turn.
+We normalize rewards within each group into a scalar advantage
+\begin{equation}
+    \hat{A}_i = \frac{R_i - \mathrm{mean}(\mathbf{R})}{\mathrm{std}(\mathbf{R}) + \varepsilon},
+\end{equation}
+and assign $\hat{A}_i$ to all generated tokens in episode $i$.
+Each batch runs one on-policy update ($\pi_\theta = \pi_{\text{old}}$), so ratio clipping is inactive.
+We regularize updates with a Schulman KL penalty ($\beta_{\text{KL}}=0.02$) toward the frozen starting adapter, yielding 15 effective updates in GRPO-R1 and 17 in GRPO-R2 after skipping zero-variance groups.
+Hard-example GRPO improves difficult cases, but broadcasting one episode advantage $\hat{A}_i$ across all turns still penalizes correct steps alongside a single wrong turn, motivating Stage~3.
+
+\subsection{Stage 3: Bifurcation Step-DPO}
+To resolve the credit-assignment blur of trajectory-level GRPO, we initialize Step-DPO from GRPO-R2 and mine mixed-outcome seeds from our GRPO-R1/R2 rollout pools on train seeds 35,000--77,999: Batches~A--B come from GRPO-R1 (seeds 35,000--54,999) and Batch~C comes from GRPO-R2 (seeds 58,000--77,999).
+For each seed with both passing and failing rollouts, we align trajectories from step~1 to find the first diverging step $t$ under the same prefix context $s_t$.
+Deterministic task rules---unit-converted value order for Sorting, and shortest-path BFS plus two-room ping-pong detection for MapReader---act only as offline verifiers, never as text generators.
+Once a rule confirms that the passing action is optimal and the failing action is suboptimal, we pair the model's own self-generated \texttt{<think>}+action output from the passing branch as $y_w$ against its failing branch output as $y_l$.
+Because 100\% of pairs come from model branches (with no teacher rewrites or synthetic templates), training avoids distribution shift and targets real reasoning slips.
+This produces 671 unique pairs---543 MapReader bifurcations (517 wrong turns and 26 ping-pong loops) and 128 Sorting errors---with Sorting repeated twice (256 entries) for 799 training pairs to reduce task imbalance.
+
+We initialize both the trainable policy $\pi_\theta$ and frozen reference policy $\pi_{\text{ref}}$ from GRPO-R2 (verified at step~0 where the initial DPO loss equals $\ln 2$).
+Computing log-probabilities only over the single-step outputs $y_w$ and $y_l$, we optimize Step-DPO~\citep{lai2024stepdpo} with a light token-mean NLL regularizer on $y_w$~\citep{pang2024iterative}:
+\begin{equation}
+\begin{aligned}
+    \mathcal{L}_{\text{Step-DPO}}(\theta) = -\mathbb{E}_{(s_t, y_w, y_l)} \Bigg[
+        &\log \sigma\!\left( \beta \log \frac{\pi_\theta(y_w \mid s_t)}{\pi_{\text{ref}}(y_w \mid s_t)} - \beta \log \frac{\pi_\theta(y_l \mid s_t)}{\pi_{\text{ref}}(y_l \mid s_t)} \right) \\
+        &+ \frac{\alpha_{\text{sft}}}{|y_w|} \log \pi_\theta(y_w \mid s_t)
+    \Bigg],
+\end{aligned}
+\end{equation}
+where $\sigma(\cdot)$ is the sigmoid function, $\beta = 0.05$, and $\alpha_{\text{sft}} = 0.05$ helps prevent probability drop on $y_w$.
+Training for 2 epochs (100 optimizer steps, batch size 16, learning rate $5 \times 10^{-6}$) fixes local decision errors while keeping formatting and earlier skills intact.
+
+
+\section{Experiment and Analysis}
+\subsection{Experimental Setup and Evaluation Splits}
+\paragraph{Implementation and Decoding.}
+All training and evaluation run in bfloat16 on one RTX~4090 (24GB) GPU using PyTorch, PEFT, and vLLM (with sleep--wake memory sharing during GRPO).
+GRPO-R1 and GRPO-R2 take about 80 minutes combined.
+Step-DPO~v1 takes 10.0 minutes of optimization on top of GRPO-R2, excluding about 36 minutes for Batch~C rollout collection and 97.8 seconds of reference log-probability precomputation.
+All thinking models are evaluated via vLLM with single-path greedy decoding (temperature 0.0, 512 max new tokens, $T_{\max}=10$, up to two format retries).
+No-think Base and Gold SFT models use a 64-token turn cap.
+We verified on Distill~v2 dev100 that vLLM produces the same action sequences as HuggingFace decoding.
+
+\paragraph{Baselines and Comparisons.}
+We compare model scales (Qwen3-1.7B vs.\ Qwen3-4B), SFT targets (action-only Gold SFT vs.\ CoT Distill~v1/v2), and post-training stages (GRPO-R1/R2 and Step-DPO~v1).
+For a fair comparison, Gold SFT replays environment gold trajectories (\texttt{enable\_thinking=False}) on the same 2,000 train seeds per task as Distill~v1.
+After stripping leading \texttt{look around} and \texttt{task} actions on MapReader, this yields 29,862 step-level pairs (15,898 Sorting and 13,964 MapReader).
+
+\paragraph{Evaluation Splits and Significance.}
+Table~\ref{tab:splits} lists our five evaluation splits.
+All \texttt{(fold, seed)} instances are disjoint from our train-fold pools (SFT: 0--9,999; GRPO: 20,000--57,999; Step-DPO Batches~A--C: 35,000--54,999 and 58,000--77,999), and distillation also excluded dev 0--1,999 instance fingerprints.
+The 4-Hop OOD split (\texttt{maxDistanceApart=4}, 11-step budget) runs via a standalone script so the submission harness keeps $T_{\max}\le 10$.
+For key comparisons, we report 95\% Wilson confidence intervals and two-sided exact paired McNemar $p$-values.
+
+\begin{table}[t]
+    \centering
+    \caption{Evaluation splits and roles. All \texttt{(fold, seed)} splits are disjoint from training pools (train seeds 0--77,999).}
+    \label{tab:splits}
+    \footnotesize
+    \setlength{\tabcolsep}{3.5pt}
+    \begin{tabular}{lllcl}
+        \toprule
+        Split & Fold \& Seeds & Episodes & $T_{\max}$ & Role / Model Selection \\
+        \midrule
+        dev1000       & dev (0--999)                 & 1,000 / task        & 10 & Standard dev evaluation \\
+        holdout1000   & dev (1,000--1,999)           & 1,000 / task        & 10 & Second dev split (R1 inspected) \\
+        Hard-3K       & train ($\ge 80{,}000$)       & 1,500 / task        & 10 & Stress test; ck25 vs.\ final selection \\
+        Hard-20K      & train ($\ge 100{,}000$)      & 10,000 / task       & 10 & Large-scale stress verification \\
+        4-Hop OOD     & dev + train ($\ge 140{,}000$) & 1K mixed + 1K pure  & 11 & Zero-shot 3-to-4-hop transfer (Map) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Main Results Across Training Stages}
+\paragraph{Backbone Selection and CoT Distillation.}
+Table~\ref{tab:main} and Figure~\ref{fig:evolution} show performance across training stages.
+Across all paired settings---zero-shot no-think (38.40\% vs.\ 6.95\%), Gold SFT (98.20\% vs.\ 97.35\%), and Distill~v1 CoT SFT (99.15\% vs.\ 98.40\%)---Qwen3-4B outperforms Qwen3-1.7B, so we use the 4B backbone for Distill~v2 and post-training.
+Enabling native thinking on untuned base models under the 512-token limit is unreliable.
+On the same dev100 subset (where 4B no-think scores 29.0\% Sorting and 56.0\% MapReader), verbose thoughts truncate before \texttt{</think>} on 49.8\% (1.7B) and 33.6\% (4B) of Sorting steps.
+This pushes Sorting IAR to 70.6\% and 46.7\% and drops Sorting SR to 0.0\% and 22.0\%.
+Although 4B MapReader rises from 56.0\% to 75.0\%, it still has 22.5\% IAR and 2,173 retries across 200 episodes.
+Compared with action-only Gold SFT, CoT distillation has two clear benefits.
+First, 4B Gold SFT peaks at 98.20\% (ck900) and drops to 97.10\% at the final step, while 4B CoT distillation improves smoothly past 99\% on both tasks.
+Second, Gold SFT averages 6.93--6.95 steps on MapReader because it issues redundant \texttt{read map} actions in single-exit 1-hop rooms.
+Distill~v2 cuts MapReader to 6.61 average steps and reaches 0.00\% IAR (vs.\ 0.13\%/0.12\% for the 40-word Distill~v1).
+
+\paragraph{Post-Training and Holdout Generalization.}
+Hard-example GRPO improves dev1000 average SR from 99.25\% (Distill~v2) to 99.75\% (GRPO-R1) and 99.80\% (GRPO-R2).
+On holdout1000, however, both GRPO rounds stall at 99.40\% (up from 98.95\%).
+Step-DPO~v1 breaks this plateau, reaching 99.90\% on dev1000 (Sorting vs.\ Distill~v2: McNemar $p=0.0078$) and 99.85\% on holdout1000.
+It solves 100.0\% of holdout1000 MapReader (vs.\ GRPO-R2: $p=0.031$) with 0.00\% IAR and zero format retries across all 4,000 episodes.
+
+\begin{table}[b]
+    \centering
+    \caption{Main results on dev1000 and holdout1000 (1,000 episodes per task, greedy decoding). Steps: average steps on success; IAR: invalid action rate (Sort / Map). From Distill~v2 onward, dev1000 IAR is 0.00\%, and Step-DPO~v1 reaches 0.00\% IAR and zero retries across all 4,000 episodes.}
+    \label{tab:main}
+    \footnotesize
+    \setlength{\tabcolsep}{3.0pt}
+    \begin{tabular}{lcccccc}
+        \toprule
+        \multirow{2}{*}{Model} & \multirow{2}{*}{Think} & \multicolumn{2}{c}{dev1000 SR\% (Steps)} & dev1000 & dev1000 IAR\% & holdout1000 \\
+        \cmidrule(lr){3-4}
+        & & Sorting & MapReader & Avg (\%) & (Sort / Map) & Sort / Map (Avg) \\
+        \midrule
+        Qwen3-1.7B Base           & No  &  7.7 (7.26) &  6.2 (7.10) &  6.95 & 2.60 / 2.12 & -- \\
+        Qwen3-4B Base             & No  & 27.6 (6.93) & 49.2 (6.23) & 38.40 & 4.78 / 8.18 & -- \\
+        1.7B Gold SFT (ck1080)    & No  & 95.3 (7.76) & 99.4 (6.96) & 97.35 & 0.00 / 0.00 & -- \\
+        4B Gold SFT (ck900)       & No  & 98.2 (7.81) & 98.2 (6.93) & 98.20 & 0.00 / 0.21 & -- \\
+        4B Gold SFT (final)       & No  & 95.4 (7.78) & 98.8 (6.95) & 97.10 & 0.00 / 0.17 & -- \\
+        \midrule
+        1.7B Distill v1           & Yes & 98.1 (7.81) & 98.7 (6.60) & 98.40 & 0.00 / 0.11 & -- \\
+        4B Distill v1             & Yes & 99.2 (7.83) & 99.1 (6.61) & 99.15 & 0.13 / 0.12 & -- \\
+        4B Distill v2             & Yes & 99.1 (7.82) & 99.4 (6.61) & 99.25 & 0.00 / 0.00 & 99.3 / 98.6 (98.95) \\
+        4B GRPO-R1                & Yes & 99.7 (7.83) & 99.8 (6.62) & 99.75 & 0.00 / 0.00 & 99.4 / 99.4 (99.40) \\
+        4B GRPO-R2                & Yes & 99.7 (7.83) & 99.9 (6.63) & 99.80 & 0.00 / 0.00 & 99.4 / 99.4 (99.40) \\
+        \midrule
+        \textbf{4B Step-DPO v1}   & Yes & \textbf{99.9} (7.84) & \textbf{99.9} (6.63) & \textbf{99.90} & \textbf{0.00 / 0.00} & \textbf{99.7} / \textbf{100.0} (\textbf{99.85}) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.90\linewidth]{fig1_evolution.pdf}
+    \caption{(a) Success rates across training stages on dev1000 (greedy decoding). (b) Zoomed-in post-training comparison on dev1000 and holdout1000, where Step-DPO~v1 breaks the holdout1000 plateau of GRPO-R2.}
+    \label{fig:evolution}
+\end{figure}
+
+\subsection{High-Difficulty Stress Testing}
+\label{sec:stress}
+\paragraph{Hard-3K Stress Comparison.}
+Because dev1000 and holdout1000 include easier 1--2 hop maps and 3--4 item puzzles, single-digit failure counts make model comparisons noisy.
+We therefore evaluate on Hard-3K and Hard-20K (Table~\ref{tab:stress_ood} and Figure~\ref{fig:stress_ood}(a)).
+On Hard-3K (1,500 hard Sorting and 1,500 pure 3-hop MapReader episodes), Distill~v2 reaches 99.53\% on Sorting (7 failures) and 96.13\% on MapReader (58 failures, 1 invalid action).
+GRPO-R2 reaches 100.00\% on Sorting and cuts MapReader failures to 26 (98.27\%, 0 invalid actions).
+Step-DPO~v1 keeps 100.00\% on Sorting and reduces MapReader failures to 4 (99.73\%).
+This cuts MapReader errors by 84.6\% over GRPO-R2 (paired McNemar $p = 2.98 \times 10^{-6}$, 23 fixes vs.\ 1 regression; Hard-3K selected final at 2,996/3,000 over ck25 at 2,988/3,000) and by 93.1\% over Distill~v2.
+
+\paragraph{Hard-20K Large-Scale Verification.}
+On Hard-20K (10,000 episodes per task), Step-DPO~v1 solves 19,988 / 20,000 episodes (99.94\%) with zero invalid actions over 181,683 steps.
+Across 10,000 distinct named 3-hop MapReader graphs (zero overlap with the 1,329 visible SFT named maps), it reaches 99.88\% (9,988 / 10,000; 95\% Wilson CI [99.79\%, 99.93\%]) at a 9.000-step average.
+We analyze its 12 residual failures in Figure~\ref{fig:stress_ood}(b) and Section~\ref{sec:diagnostics}.
+
+\paragraph{Remark on Generator Reuse and Split Overlap.}
+On MapReader, cross-fold generator reuse means that among episodes that read the map, 443 / 658 in dev1000 and 451 / 678 in holdout1000 match visible v2 SFT map texts verbatim.
+On the remaining map-reading episodes whose map text never appears in visible SFT trajectories, Step-DPO~v1 solves 215 / 215 (100.0\%) on dev1000 and 227 / 227 (100.0\%) on holdout1000.
+On Hard-20K MapReader, all 10,000 named room-connection graphs are distinct and have zero overlap with visible SFT named maps; ignoring room names, directions, and endpoints leaves 9,425 undirected isomorphism classes, with 152 episodes isomorphic to visible SFT graphs.
+On Sorting, each fold reuses 100 fixed item-quantity templates indexed by \texttt{seed \% 100} while randomizing room layouts and distractors.
+Thus, dev1000 (99.90\%) and holdout1000 (99.70\%) share the 100 dev-fold templates (0 / 100 overlap with the 100 v2 SFT templates), while Hard-3K (17 templates) and Hard-20K (44 templates, 10,000 / 10,000 = 100.00\%, train fold) test scene and distractor invariance across randomized rooms.
+
+\subsection{Generalizable CoT Planning: Zero-Shot 4-Hop Evaluation}
+To test transfer from 3-hop training to longer paths, we evaluate zero-shot on 4-hop MapReader maps (\texttt{maxDistanceApart=4}) under an 11-step budget matching $2 \times 4 + 3 = 11$ steps with map reading (Table~\ref{tab:stress_ood} and Figure~\ref{fig:stress_ood}(a)).
+On the mixed 1--4 hop dev1000 split, Step-DPO~v1 reaches 98.20\% (982 / 1,000) with zero invalid actions.
+On Pure~4-Hop~1K (1,000 pure 4-hop maps), the gap between stages widens.
+Distill~v2 drops to 77.70\% (223 failures, 55 invalid actions, 0.50\% IAR), and GRPO-R2 reaches only 81.70\% (+4.00 points, 183 failures, 34 invalid actions, 0.31\% IAR).
+Step-DPO~v1 solves 945 / 1,000 episodes (94.50\%, 55 failures, 0\% IAR), beating Distill~v2 by +16.80 points and GRPO-R2 by +12.80 points (paired McNemar $p = 6.1 \times 10^{-30}$, 138 fixes vs.\ 10 regressions).
+
+Distill~v2 and GRPO rely on episode-level supervision within 10 steps, so their accuracy drops and 34--55 invalid actions appear once episodes require 11 steps.
+By aligning step-by-step $(\tau_t, a_t)$ reasoning at local decision points, bifurcation Step-DPO transfers much better to 4-hop maps with zero invalid actions.
+
+\begin{table}[t]
+    \centering
+    \caption{Results on 3-hop stress tests (Hard-3K, Hard-20K) and zero-shot 4-hop OOD evaluation (\texttt{maxDistanceApart=4}, 11-step budget) with 95\% Wilson CIs. *Hard-3K and Hard-20K Sorting come from the train fold and test scene/distractor invariance (Section~\ref{sec:stress}).}
+    \label{tab:stress_ood}
+    \footnotesize
+    \setlength{\tabcolsep}{3.0pt}
+    \begin{tabular}{llcccc}
+        \toprule
+        Benchmark & Model & Sorting SR* & MapReader SR [95\% CI] & Map Fails & Map IAR \\
+        \midrule
+        Hard-3K (1.5K/task) & 4B Distill v2           & 99.53\% & 96.13\% [95.03, 97.00] & 58 & 0.01\% \\
+        Hard-3K (1.5K/task) & 4B GRPO-R2              & 100.00\% & 98.27\% [97.47, 98.81] & 26 & 0.00\% \\
+        Hard-3K (1.5K/task) & \textbf{4B Step-DPO v1} & \textbf{100.00\%} & \textbf{99.73\%} [99.32, 99.90] & \textbf{4} & \textbf{0.00\%} \\
+        \midrule
+        Hard-20K (10K/task) & \textbf{4B Step-DPO v1} & \textbf{100.00\%} & \textbf{99.88\%} [99.79, 99.93] & \textbf{12} & \textbf{0.00\%} \\
+        \midrule
+        4-Hop OOD (dev1000) & \textbf{4B Step-DPO v1} & -- & \textbf{98.20\%} [97.17, 98.86] & 18 & \textbf{0.00\%} \\
+        Pure 4-Hop 1K (11-step) & 4B Distill v2       & -- & 77.70\% [75.02, 80.17] & 223 & 0.50\% \\
+        Pure 4-Hop 1K (11-step) & 4B GRPO-R2          & -- & 81.70\% [79.18, 83.97] & 183 & 0.31\% \\
+        Pure 4-Hop 1K (11-step) & \textbf{4B Step-DPO v1} & -- & \textbf{94.50\%} [92.91, 95.75] & \textbf{55} & \textbf{0.00\%} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{figure}[b]
+    \centering
+    \includegraphics[width=0.90\linewidth]{fig3_stress_and_ood.pdf}
+    \caption{(a) MapReader success rates (95\% Wilson CIs) on 3-hop stress tests and zero-shot 4-hop evaluation (\texttt{maxDistanceApart=4}, 11-step budget). (b) Breakdown of the 12 residual failures in Hard-20K MapReader.}
+    \label{fig:stress_ood}
+\end{figure}
+
+\subsection{Data and Training Efficiency}
+\paragraph{Early Saturation and Redundancy in Offline SFT.}
+Uniform offline distillation saturates much earlier than full-epoch training suggests.
+Because our SFT runs shuffle step pairs without replacement over one epoch with a constant learning rate ($10^{-4}$), intermediate checkpoints match training from scratch on the same data fraction.
+In Figure~\ref{fig:sft_strata}(a) and Table~\ref{tab:efficiency}, 4B Distill~v1 reaches 96.0\% average SR on dev100 (97\% Sorting, 95\% MapReader) after 180 steps (9.9\% of the data, or 2,880 pairs).
+At the same data budget, it beats action-only 4B Gold SFT (86.0\%) by +10.0 points and 1.7B Gold SFT (70.5\%) by +25.5 points.
+By 540--720 steps (29.6\%--39.5\% of the data), 4B Distill~v1 reaches 99.0\%--100.0\% on dev100.
+Finishing 100\% of Distill~v2 (29,195 pairs, 118.7 minutes) clears the remaining 0.13\%/0.12\% invalid actions to give RL a 0.00\% IAR start, but the last 60\% of uniform data brings diminishing returns.
+Re-distilling a second 29K-pair corpus from v1 to v2 adds only +0.10\,pp on dev1000, while Gold SFT degrades under longer uniform training (dropping to 72\% at ck1260).
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.90\linewidth]{fig2_sft_and_strata.pdf}
+    \caption{(a) SFT checkpoint accuracy on dev100 Sorting (1 epoch, constant learning rate), showing early saturation for CoT distillation and late instability for Gold SFT. (b) Accuracy across six dev1000 difficulty strata ($N=1{,}000$ per task).}
+    \label{fig:sft_strata}
+\end{figure}
+
+\paragraph{Sample and Compute Efficiency of Targeted Post-Training.}
+Focusing post-training on failing states is much more efficient than scaling uniform SFT (Table~\ref{tab:efficiency}).
+Hard-example GRPO-R1 and GRPO-R2 use only 32 effective updates combined (15 + 17 updates over 79.7 minutes on one RTX~4090) to cut Hard-3K MapReader failures from 58 to 26.
+Once episode accuracy nears 99\%, however, online rollouts lose efficiency: by late GRPO-R2, 81.25\% of rollout groups have zero reward variance and are skipped.
+Step-DPO~v1 trains on 799 step-level pairs (671 unique pairs, 2.7\% of SFT steps) starting from GRPO-R2.
+After 25 steps (2.5 minutes of optimization), it cuts Hard-3K MapReader failures from 26 to 12 (99.20\%).
+After 100 steps (10.0 minutes of optimization), it reaches 4 failures ($-$84.6\%) and raises Pure~4-Hop~1K accuracy by +12.80\,pp.
+
+\begin{table}[t]
+    \centering
+    \caption{Data and compute efficiency on one RTX~4090 (24GB). SFT runs use 1 epoch with constant learning rate ($10^{-4}$), so intermediate checkpoints reflect exact data fractions. *Scaled proportionally from the 118.7-minute full 1-epoch run. $\dagger$Optimization time only (excluding $\sim$36\,min Batch~C rollout collection and 97.8\,s reference precomputation).}
+    \label{tab:efficiency}
+    \footnotesize
+    \setlength{\tabcolsep}{2.2pt}
+    \begin{tabular}{llcll}
+        \toprule
+        Stage & Data Budget & Updates & 4090 Time & Key Efficiency Gain \\
+        \midrule
+        4B Distill v1 (10\%, ck180)  & 2,880 pairs         & 180   & $\sim$12 min* & dev100: 96.0\% (vs.\ Gold 86.0\%) \\
+        4B Distill v1 (40\%, ck720)  & 11,520 pairs        & 720   & $\sim$47 min* & dev100: 100.0\% (early saturation) \\
+        4B Distill v2 (100\%, final) & 29,195 pairs        & 1,825 & 118.7 min     & dev1000: 99.25\%, 0.00\% IAR \\
+        \midrule
+        4B GRPO-R1 + R2              & 492 / 576 entries   & 32    & 79.7 min      & Hard-3K Map fails: 58 $\to$ 26 \\
+        4B Step-DPO v1 (ck25)        & 799 (671 uniq.)     & 25    & 2.5 min$\dagger$  & Hard-3K fails: 26 $\to$ 12 ($-$53.8\%) \\
+        \textbf{4B Step-DPO v1}      & \textbf{799 (671 uniq., 2.7\%)} & \textbf{100} & \textbf{10.0 min$\dagger$} & \textbf{Hard-3K: 4 fails; 4-Hop +12.8\,pp} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Stratified Analysis, Optimization Dynamics, and Error Taxonomy}
+\label{sec:diagnostics}
+\paragraph{Difficulty-Stratified Retention.}
+Because GRPO and Step-DPO focus updates on hard episodes, we check for forgetting by grouping dev1000 ($N=1{,}000$ per task) into six difficulty tiers (Figure~\ref{fig:sft_strata}(b)).
+On all simpler tiers---3-item Sorting ($n=380$), 4-item Sorting ($n=320$), 1-hop MapReader ($n=342$), and 2-hop MapReader ($n=331$)---both GRPO-R2 and Step-DPO~v1 reach 100.0\%, closing Distill~v2's 0.6\% gap on 4-item Sorting.
+No accuracy drop occurs on these simpler tiers alongside our anchor seeds, KL penalty, and SFT regularizer.
+All remaining gains occur on the hardest tiers: 5-item Sorting ($n=300$) rises from 97.7\% (Distill~v2) to 99.0\% (GRPO-R2) and 99.7\% (Step-DPO~v1), and 3-hop MapReader ($n=327$) rises from 98.2\% to 99.7\%.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.90\linewidth]{fig4_posttrain_dynamics.pdf}
+    \caption{Post-training dynamics. (a) Hard-pool rollout accuracy and Schulman KL divergence ($<0.0012$) across GRPO-R1 (15 updates) and GRPO-R2 (17 updates). (b) Step-DPO~v1 loss, reward margin, and log-probability shifts over 100 steps (raw faint, 7-step moving average bold).}
+    \label{fig:dynamics}
+\end{figure}
+
+\paragraph{Post-Training Optimization Dynamics.}
+In Figure~\ref{fig:dynamics}(a), GRPO-R1 (15 updates) and GRPO-R2 (17 updates) keep high hard-pool rollout accuracy while holding Schulman KL divergence below 0.0011 (peak 0.00105 in R1 and 0.00053 in R2), avoiding format drift.
+In Figure~\ref{fig:dynamics}(b), Step-DPO~v1 starts at the identity loss $\ln 2 \approx 0.693$ at step~0 and decreases smoothly to 0.494 over 100 steps, raising the implicit reward margin to $+9.39$.
+With the SFT regularizer ($\alpha_{\text{sft}}=0.05$), chosen log-probabilities stay near zero ($\Delta \log \pi = -0.47$ at step~100), while rejected completions drop to $\Delta \log \pi = -9.85$.
+
+\paragraph{Residual Error Taxonomy.}
+On Hard-20K MapReader (12 failures out of 10,000 named-graph-disjoint 3-hop maps; Figure~\ref{fig:stress_ood}(b)), failures fall into three types: 8 episodes (66.7\%, score 0.5) fetch the coin but take a detour or hallucinate a return shortcut, 3 episodes (25.0\%, score 0.5) make a single direction slip, and 1 episode (8.3\%, score 0.0) enters a two-room loop.
+Across all 4,000 standard episodes (dev1000 and holdout1000), Step-DPO~v1 triggers zero format retries and zero invalid actions, leaving only 5 failures: 4 unitless Sorting slips with mixed single- and multi-digit counts (dev1000 seed~436; holdout1000 seeds~1051, 1651, and 1730) and 1 three-hop MapReader failure (dev1000 seed~844).
+
+\paragraph{Qualitative Case Study.}
+To show why valid formatting alone is not enough, Table~\ref{tab:case_study} compares GRPO-R2 and Step-DPO~v1 on a holdout1000 Sorting episode (seed~1330; an evaluation trace, not a DPO training pair) with four mixed-unit items (43mm concrete, 38cm concrete, 8m acrylic, 41m plastic).
+Both models take only legal actions (0\% IAR).
+GRPO-R2 converts \texttt{43mm=43mm} correctly in its step-1 thought, but slips to \texttt{4300mm} when sorting the list; it puts 38cm of concrete into the box first and fails on step~2.
+Step-DPO~v1 keeps the conversion consistent, starts with 43mm, and solves all four items in eight optimal actions.
+
+\begin{table}[!ht]
+    \centering
+    \caption{Evaluation case study on holdout1000 Sorting (seed~1330; evaluation trace, not a DPO training pair). Both models take only legal actions, but a single slip (\texttt{43mm} $\to$ \texttt{4300mm}) causes GRPO-R2 to fail on step~2.}
+    \label{tab:case_study}
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{>{\raggedright\arraybackslash}p{2.35cm}>{\raggedright\arraybackslash}p{10.7cm}}
+        \toprule
+        Model & Step-1 Reasoning Trace (\texttt{<think>...</think>}) \& Resulting Trajectory \\
+        \midrule
+        \textbf{GRPO-R2} \newline (Fail, 2 steps, score $-1.0$) &
+        \texttt{<think>} Not in box: 43mm=43mm (concrete), 41m=41000mm (plastic), 8m=8000mm (acrylic), 38cm=380mm (concrete). Order: 380mm $<$ \textbf{4300mm} $<$ 8000mm $<$ 41000mm. Smallest is 38cm of concrete, so take 38cm of concrete. \texttt{</think>} \newline
+        \textbf{Actions:} \texttt{take 38cm of concrete} $\to$ \texttt{put 38cm of concrete in box} (wrong order; terminates). \\
+        \midrule
+        \textbf{Step-DPO v1} \newline (Pass, 8 steps, score $+1.0$) &
+        \texttt{<think>} Not in box: 43mm=43mm (concrete), 38cm=380mm (concrete), 8m=8000mm (acrylic), 41m=41000mm (plastic). Order: \textbf{43mm} $<$ 380mm $<$ 8000mm $<$ 41000mm. Smallest is 43mm of concrete, so take 43mm of concrete. \texttt{</think>} \newline
+        \textbf{Actions:} \texttt{take 43mm of concrete} $\to$ \texttt{put ... in box} $\to$ 38cm $\to$ 8m $\to$ 41m (solved in 8 steps). \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Conclusion and Reflection}
+\paragraph{Summary.}
+We presented a three-stage post-training pipeline---structured CoT distillation, two-round hard-example GRPO, and bifurcation Step-DPO---to train a compact Qwen3-4B agent for 10-step TextWorldExpress tasks on one RTX~4090 GPU with no external inference solvers.
+Our final Step-DPO~v1 policy reaches near-ceiling accuracy with zero invalid actions and zero retries across standard dev splits, non-overlapping map subsets, and 10,000 named-graph-disjoint Hard-20K maps.
+Targeting local diverging steps also improves zero-shot transfer from 3-hop training to 4-hop evaluation over trajectory-level RL.
+
+\paragraph{Key Reflections on Data and Training Efficiency.}
+First, structured CoT distillation does not just elicit reasoning; it compresses reasoning to fit a tight budget.
+Under the same 512-token limit, untuned base models with native thinking truncate often and fail format checks, whereas concise distilled traces remain accurate and fast.
+Second, uniform offline SFT saturates early: 10\% of the data already reaches 96.0\% on dev100 and 30\%--40\% approaches saturation, so under tight API or compute budgets it is better to stop SFT early than to scale uniform data.
+Third, once accuracy approaches 99\%, trajectory-level RL wastes most rollouts on zero-variance groups (over 80\% by late GRPO-R2) and blurs credit assignment across turns.
+Shifting compute to a small set of step-level bifurcation pairs yields much higher efficiency and stronger transfer to longer maps.
+
+\paragraph{Limitations.}
+First, our concise CoT format depends on distillation from a stronger teacher; without teacher examples, a 4B model struggles to learn compact reasoning traces within a tight token limit on its own.
+Second, although inference uses no external tools, offline Step-DPO pair construction relies on deterministic task rules (Sorting unit conversion and MapReader BFS) to check step optimality across diverging branches; open-ended tasks without clear rules would require a learned verifier.
+
+
+\bibliography{references}
+\bibliographystyle{iclr2025_conference}
+
+\end{document}

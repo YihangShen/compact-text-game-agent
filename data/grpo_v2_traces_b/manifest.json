@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "candidates_sha256": "f22a1bcb57276fb888001bfa4b19af8468b091ea480ea24979bf2cf75763743a",
+  "seeds_per_task": {
+    "sorting": 1200,
+    "mapreader": 1200
+  },
+  "settings": {
+    "tasks": [
+      "sorting",
+      "mapreader"
+    ],
+    "start_seed": 45000,
+    "scan_games": 10000,
+    "max_candidates": 1200,
+    "fp_dir": "data/distill",
+    "exclude_sft_dirs": [],
+    "extend_from": null,
+    "sorting_unitless": 300,
+    "candidates_file": "data/grpo_v2_candidates_s45000.json",
+    "prefilter_only": false,
+    "skip_prefilter": false,
+    "model_dir": "models/Qwen3-4B",
+    "lora_path": "outputs/qwen3-4b-grpo-v1",
+    "backend": "vllm",
+    "gpu_memory_utilization": 0.9,
+    "max_model_len": 4096,
+    "max_lora_rank": 16,
+    "k_rollouts": 4,
+    "batch_size": 128,
+    "max_steps": 10,
+    "max_retries": 2,
+    "temperature": 0.8,
+    "max_new_tokens": 512,
+    "no_thinking": false,
+    "limit_per_task": 0,
+    "trace_dir": "data/grpo_v2_traces_b",
+    "output_jsonl": "data/grpo_hard_seeds.jsonl",
+    "output_stats": "data/grpo_hard_stats.json",
+    "output_hard_json": "data/grpo_train_seeds.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "total_pairs": 799,
+  "trace_dirs": [
+    "data/grpo_v2_traces",
+    "data/grpo_v2_traces_b",
+    "data/grpo_v2_traces_c"
+  ],
+  "sorting_repeat": 2,
+  "counts": {
+    "mapreader:branch_on_policy": 517,
+    "mapreader:branch_ping_pong": 26,
+    "sorting:branch_on_policy": 256,
+    "unique_mapreader": 543,
+    "unique_sorting": 128
+  }
+}

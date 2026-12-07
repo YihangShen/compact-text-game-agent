@@ -1,0 +1,25 @@
+{
+  "elapsed_s": 1594.8,
+  "summary": {
+    "sorting": {
+      "mined": 1200,
+      "categories": {
+        "all_optimal": 1157,
+        "mixed_success": 43
+      },
+      "hard_fail_or_mixed": 43,
+      "hard_plus_suboptimal": 43
+    },
+    "mapreader": {
+      "mined": 1200,
+      "categories": {
+        "all_optimal": 947,
+        "mixed_success": 218,
+        "mixed_optimal": 11,
+        "all_fail": 24
+      },
+      "hard_fail_or_mixed": 242,
+      "hard_plus_suboptimal": 253
+    }
+  }
+}

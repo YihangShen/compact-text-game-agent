@@ -1,0 +1,2371 @@
+{
+  "source_run": "grpo_mine_2k_k8",
+  "selection_random_seed": 42,
+  "selection_rules": {
+    "common": "Only mixed_success seeds from the train fold. Logged rollouts are used for selection.",
+    "sorting": "Group by sorted original item names, quantities and units. Keep up to three per combination with observed sorting errors. First prefer historical 4/8 success, then new failure modes and different rooms.",
+    "mapreader": "Reserve 16 for return detours with timely pickup, then 32 for no coin and 48 for late pickups. The two outbound groups come from seeds with 2–6 successes and are ranked by closeness to 4/8."
+  },
+  "summary": {
+    "seed_counts": {
+      "sorting": 40,
+      "mapreader": 96
+    },
+    "sorting_distinct_item_combinations": 14,
+    "sorting_seeds_per_combination_histogram": {
+      "1": 1,
+      "3": 13
+    },
+    "mapreader_strata": {
+      "return_detour": 16,
+      "no_coin": 32,
+      "late_pickup": 48
+    },
+    "historical_success_count_histogram": {
+      "sorting": {
+        "4": 4,
+        "5": 1,
+        "6": 9,
+        "7": 26
+      },
+      "mapreader": {
+        "3": 25,
+        "4": 35,
+        "5": 21,
+        "6": 6,
+        "7": 9
+      }
+    }
+  },
+  "recommended_rollout_config": {
+    "rollouts_per_seed": 8,
+    "temperature": 0.8,
+    "max_steps": 10
+  },
+  "seeds": [
+    {
+      "task": "sorting",
+      "seed": 23740,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 546,
+      "start_room": "supermarket",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "11kg of cedar",
+        "18mg of brick",
+        "34kg of brick",
+        "42g of brick",
+        "6g of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 32940,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1958,
+      "start_room": "laundry room",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 1
+      },
+      "item_combination": [
+        "11kg of cedar",
+        "18mg of brick",
+        "34kg of brick",
+        "42g of brick",
+        "6g of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 29140,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1186,
+      "start_room": "corridor",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "11kg of cedar",
+        "18mg of brick",
+        "34kg of brick",
+        "42g of brick",
+        "6g of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 30744,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1700,
+      "start_room": "supermarket",
+      "failure_counts": {
+        "removed_boxed_item": 1
+      },
+      "item_combination": [
+        "11mg of brick",
+        "22g of marble",
+        "27kg of marble",
+        "36kg of oak",
+        "9kg of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 22544,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 403,
+      "start_room": "pantry",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 1
+      },
+      "item_combination": [
+        "11mg of brick",
+        "22g of marble",
+        "27kg of marble",
+        "36kg of oak",
+        "9kg of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 27144,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 950,
+      "start_room": "driveway",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "11mg of brick",
+        "22g of marble",
+        "27kg of marble",
+        "36kg of oak",
+        "9kg of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 27471,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 990,
+      "start_room": "bathroom",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 4
+      },
+      "item_combination": [
+        "13g of wood",
+        "22g of marble",
+        "29g of wood",
+        "6kg of marble",
+        "7mg of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 20271,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 133,
+      "start_room": "corridor",
+      "failure_counts": {
+        "wrong_box_order_at_item_3": 1
+      },
+      "item_combination": [
+        "13g of wood",
+        "22g of marble",
+        "29g of wood",
+        "6kg of marble",
+        "7mg of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 32171,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 1870,
+      "start_room": "pantry",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 2
+      },
+      "item_combination": [
+        "13g of wood",
+        "22g of marble",
+        "29g of wood",
+        "6kg of marble",
+        "7mg of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 41413,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1609,
+      "start_room": "bathroom",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 4
+      },
+      "item_combination": [
+        "15m of brick",
+        "2mm of brick",
+        "34mm of brick",
+        "3cm of brick",
+        "4cm of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 34313,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 1541,
+      "start_room": "living room",
+      "failure_counts": {
+        "invalid_output_limit": 1,
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "15m of brick",
+        "2mm of brick",
+        "34mm of brick",
+        "3cm of brick",
+        "4cm of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 23613,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 37,
+      "start_room": "bedroom",
+      "failure_counts": {
+        "removed_boxed_item": 1
+      },
+      "item_combination": [
+        "15m of brick",
+        "2mm of brick",
+        "34mm of brick",
+        "3cm of brick",
+        "4cm of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 25374,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 741,
+      "start_room": "corridor",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "15m of wood",
+        "17m of brick",
+        "19m of cedar",
+        "2mm of marble",
+        "39m of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 30574,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1683,
+      "start_room": "street",
+      "failure_counts": {
+        "wrong_box_order_at_item_4": 1
+      },
+      "item_combination": [
+        "15m of wood",
+        "17m of brick",
+        "19m of cedar",
+        "2mm of marble",
+        "39m of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 28674,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1133,
+      "start_room": "laundry room",
+      "failure_counts": {
+        "wrong_box_order_at_item_3": 1
+      },
+      "item_combination": [
+        "15m of wood",
+        "17m of brick",
+        "19m of cedar",
+        "2mm of marble",
+        "39m of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 23761,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 549,
+      "start_room": "laundry room",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "17cm of marble",
+        "2mm of oak",
+        "31mm of wood",
+        "33cm of brick",
+        "37m of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 26161,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 834,
+      "start_room": "pantry",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "17cm of marble",
+        "2mm of oak",
+        "31mm of wood",
+        "33cm of brick",
+        "37m of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 24861,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 680,
+      "start_room": "laundry room",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "17cm of marble",
+        "2mm of oak",
+        "31mm of wood",
+        "33cm of brick",
+        "37m of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 21717,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 303,
+      "start_room": "backyard",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 3
+      },
+      "item_combination": [
+        "17cm of oak",
+        "23m of brick",
+        "46m of cedar",
+        "49mm of brick",
+        "4mm of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 32717,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1931,
+      "start_room": "driveway",
+      "failure_counts": {
+        "wrong_box_order_at_item_4": 1
+      },
+      "item_combination": [
+        "17cm of oak",
+        "23m of brick",
+        "46m of cedar",
+        "49mm of brick",
+        "4mm of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 22517,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 398,
+      "start_room": "bathroom",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 1
+      },
+      "item_combination": [
+        "17cm of oak",
+        "23m of brick",
+        "46m of cedar",
+        "49mm of brick",
+        "4mm of marble"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 28438,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 1102,
+      "start_room": "bedroom",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 2
+      },
+      "item_combination": [
+        "18g of marble",
+        "27g of oak",
+        "7mg of brick",
+        "8kg of oak",
+        "9g of brick"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 27738,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 1020,
+      "start_room": "bathroom",
+      "failure_counts": {
+        "wrong_box_order_at_item_3": 2
+      },
+      "item_combination": [
+        "18g of marble",
+        "27g of oak",
+        "7mg of brick",
+        "8kg of oak",
+        "9g of brick"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 30438,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1665,
+      "start_room": "living room",
+      "failure_counts": {
+        "removed_boxed_item": 1
+      },
+      "item_combination": [
+        "18g of marble",
+        "27g of oak",
+        "7mg of brick",
+        "8kg of oak",
+        "9g of brick"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 33058,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1972,
+      "start_room": "supermarket",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 1
+      },
+      "item_combination": [
+        "19l of marble",
+        "22l of marble",
+        "39ml of brick",
+        "41l of marble",
+        "7l of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 25536,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 757,
+      "start_room": "corridor",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 4
+      },
+      "item_combination": [
+        "19m of marble",
+        "2cm of wood",
+        "30m of wood",
+        "44mm of brick",
+        "5mm of wood"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 20236,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 126,
+      "start_room": "backyard",
+      "failure_counts": {
+        "removed_boxed_item": 2
+      },
+      "item_combination": [
+        "19m of marble",
+        "2cm of wood",
+        "30m of wood",
+        "44mm of brick",
+        "5mm of wood"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 23636,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 532,
+      "start_room": "street",
+      "failure_counts": {
+        "wrong_box_order_at_item_3": 1
+      },
+      "item_combination": [
+        "19m of marble",
+        "2cm of wood",
+        "30m of wood",
+        "44mm of brick",
+        "5mm of wood"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 32320,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1886,
+      "start_room": "corridor",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "20g of wood",
+        "35g of marble",
+        "44mg of cedar",
+        "48kg of brick",
+        "7g of wood"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 30420,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1663,
+      "start_room": "backyard",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 1
+      },
+      "item_combination": [
+        "20g of wood",
+        "35g of marble",
+        "44mg of cedar",
+        "48kg of brick",
+        "7g of wood"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 21820,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 315,
+      "start_room": "pantry",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "20g of wood",
+        "35g of marble",
+        "44mg of cedar",
+        "48kg of brick",
+        "7g of wood"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 31169,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1750,
+      "start_room": "bedroom",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 4
+      },
+      "item_combination": [
+        "23mg of oak",
+        "2g of marble",
+        "38mg of marble",
+        "39mg of wood",
+        "9g of oak"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 20269,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 132,
+      "start_room": "kitchen",
+      "failure_counts": {
+        "step_limit": 1,
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "23mg of oak",
+        "2g of marble",
+        "38mg of marble",
+        "39mg of wood",
+        "9g of oak"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 24169,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 598,
+      "start_room": "living room",
+      "failure_counts": {
+        "wrong_box_order_at_item_3": 2
+      },
+      "item_combination": [
+        "23mg of oak",
+        "2g of marble",
+        "38mg of marble",
+        "39mg of wood",
+        "9g of oak"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 36637,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 1329,
+      "start_room": "living room",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 2
+      },
+      "item_combination": [
+        "24 bananas",
+        "30 strawberries",
+        "36 papayas",
+        "5 peaches",
+        "6 strawberries"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 35937,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1315,
+      "start_room": "supermarket",
+      "failure_counts": {
+        "removed_boxed_item": 1
+      },
+      "item_combination": [
+        "24 bananas",
+        "30 strawberries",
+        "36 papayas",
+        "5 peaches",
+        "6 strawberries"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 40837,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1411,
+      "start_room": "living room",
+      "failure_counts": {
+        "wrong_box_order_at_item_2": 1
+      },
+      "item_combination": [
+        "24 bananas",
+        "30 strawberries",
+        "36 papayas",
+        "5 peaches",
+        "6 strawberries"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 29008,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 1169,
+      "start_room": "living room",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 2
+      },
+      "item_combination": [
+        "35ml of marble",
+        "39l of marble",
+        "42l of wood",
+        "48l of marble",
+        "5ml of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 30508,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1673,
+      "start_room": "corridor",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 1
+      },
+      "item_combination": [
+        "35ml of marble",
+        "39l of marble",
+        "42l of wood",
+        "48l of marble",
+        "5ml of cedar"
+      ]
+    },
+    {
+      "task": "sorting",
+      "seed": 32608,
+      "fold": "train",
+      "game_params": "",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1920,
+      "start_room": "bathroom",
+      "failure_counts": {
+        "wrong_box_order_at_item_1": 1
+      },
+      "item_combination": [
+        "35ml of marble",
+        "39l of marble",
+        "42l of wood",
+        "48l of marble",
+        "5ml of cedar"
+      ]
+    },
+    {
+      "task": "mapreader",
+      "seed": 21042,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 356,
+      "start_room": "pantry",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 1,
+        "return_detour": 2
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20050,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 21,
+      "start_room": "canteen",
+      "failure_counts": {
+        "return_detour": 2
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21571,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 540,
+      "start_room": "bedchamber",
+      "failure_counts": {
+        "return_detour": 2
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21860,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 636,
+      "start_room": "scullery",
+      "failure_counts": {
+        "return_detour": 2
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20496,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 169,
+      "start_room": "office",
+      "failure_counts": {
+        "late_pickup": 1,
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20361,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 126,
+      "start_room": "steam room",
+      "failure_counts": {
+        "late_pickup": 1,
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30825,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 6,
+      "source_line": 1459,
+      "start_room": "attic",
+      "failure_counts": {
+        "no_coin": 1,
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22288,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 785,
+      "start_room": "office",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21613,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 553,
+      "start_room": "side yard",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30076,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1219,
+      "start_room": "vault",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21104,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 378,
+      "start_room": "laundry place",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22238,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 766,
+      "start_room": "cubicle",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20639,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 214,
+      "start_room": "cubicle",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20905,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 304,
+      "start_room": "recreation zone",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22078,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 713,
+      "start_room": "alley",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31703,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 7,
+      "source_line": 1755,
+      "start_room": "garage",
+      "failure_counts": {
+        "return_detour": 1
+      },
+      "stratum": "return_detour"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31344,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1623,
+      "start_room": "kitchenette",
+      "failure_counts": {
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31242,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1583,
+      "start_room": "laundromat",
+      "failure_counts": {
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30285,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1280,
+      "start_room": "laundry place",
+      "failure_counts": {
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30349,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1304,
+      "start_room": "cupboard",
+      "failure_counts": {
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30705,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1421,
+      "start_room": "living room",
+      "failure_counts": {
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22200,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 757,
+      "start_room": "cupboard",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 32304,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1971,
+      "start_room": "playroom",
+      "failure_counts": {
+        "invalid_output_limit": 1,
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20489,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 166,
+      "start_room": "salon",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22267,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 777,
+      "start_room": "cubicle",
+      "failure_counts": {
+        "invalid_output_limit": 1,
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31651,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1731,
+      "start_room": "cellar",
+      "failure_counts": {
+        "late_pickup": 2,
+        "no_coin": 2
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22959,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1021,
+      "start_room": "cookery",
+      "failure_counts": {
+        "late_pickup": 2,
+        "no_coin": 2
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22572,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 885,
+      "start_room": "greenhouse",
+      "failure_counts": {
+        "no_coin": 5
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 23235,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1125,
+      "start_room": "launderette",
+      "failure_counts": {
+        "no_coin": 5
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20631,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 211,
+      "start_room": "bathroom",
+      "failure_counts": {
+        "no_coin": 5
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 32027,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1869,
+      "start_room": "side yard",
+      "failure_counts": {
+        "no_coin": 5
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31748,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1775,
+      "start_room": "garage",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22858,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 980,
+      "start_room": "laundromat",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20331,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 117,
+      "start_room": "bar",
+      "failure_counts": {
+        "invalid_output_limit": 1,
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31993,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1857,
+      "start_room": "bar",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 4
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20562,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 189,
+      "start_room": "parlor",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21011,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 344,
+      "start_room": "cupboard",
+      "failure_counts": {
+        "late_pickup": 2,
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 23153,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1090,
+      "start_room": "pantry",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31447,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1664,
+      "start_room": "canteen",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30450,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1339,
+      "start_room": "bedroom",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20261,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 93,
+      "start_room": "storage room",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20385,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 134,
+      "start_room": "sauna",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30685,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1415,
+      "start_room": "cellar",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31626,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1716,
+      "start_room": "supermarket",
+      "failure_counts": {
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 23345,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1167,
+      "start_room": "study",
+      "failure_counts": {
+        "late_pickup": 2,
+        "no_coin": 3
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31915,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1832,
+      "start_room": "bar",
+      "failure_counts": {
+        "no_coin": 2,
+        "return_detour": 1
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30564,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1379,
+      "start_room": "sauna",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 2
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20107,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 44,
+      "start_room": "garage",
+      "failure_counts": {
+        "late_pickup": 1,
+        "no_coin": 2
+      },
+      "stratum": "no_coin"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22996,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1035,
+      "start_room": "garage",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31947,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1844,
+      "start_room": "workshop",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31417,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1650,
+      "start_room": "cookhouse",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30340,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1301,
+      "start_room": "sauna",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22888,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 989,
+      "start_room": "chamber",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20010,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 7,
+      "start_room": "kitchen",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30529,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1369,
+      "start_room": "attic",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20720,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 240,
+      "start_room": "pantry",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20173,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 60,
+      "start_room": "office",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21132,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 385,
+      "start_room": "steam room",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20776,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 258,
+      "start_room": "office",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20798,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 265,
+      "start_room": "cookery",
+      "failure_counts": {
+        "late_pickup": 4
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30207,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1259,
+      "start_room": "shower",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22973,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1029,
+      "start_room": "steam room",
+      "failure_counts": {
+        "invalid_output_limit": 1,
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21028,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 350,
+      "start_room": "garage",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21013,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 345,
+      "start_room": "chamber",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22791,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 957,
+      "start_room": "studio",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30522,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1367,
+      "start_room": "chamber",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 23025,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 1045,
+      "start_room": "storage room",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22285,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 784,
+      "start_room": "bedroom",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21420,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 486,
+      "start_room": "storage room",
+      "failure_counts": {
+        "invalid_output_limit": 1,
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21720,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 587,
+      "start_room": "study",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20670,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 4,
+      "source_line": 224,
+      "start_room": "steam room",
+      "failure_counts": {
+        "invalid_output_limit": 2,
+        "late_pickup": 2
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31222,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1575,
+      "start_room": "office",
+      "failure_counts": {
+        "late_pickup": 5
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 32137,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1905,
+      "start_room": "chamber",
+      "failure_counts": {
+        "late_pickup": 5
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30606,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1388,
+      "start_room": "garage",
+      "failure_counts": {
+        "late_pickup": 5
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30950,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1500,
+      "start_room": "study",
+      "failure_counts": {
+        "late_pickup": 5
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31763,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1781,
+      "start_room": "cookery",
+      "failure_counts": {
+        "late_pickup": 5
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31695,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1748,
+      "start_room": "basement",
+      "failure_counts": {
+        "late_pickup": 4,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 21605,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 550,
+      "start_room": "salon",
+      "failure_counts": {
+        "late_pickup": 4,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31742,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1772,
+      "start_room": "cookery",
+      "failure_counts": {
+        "late_pickup": 4,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 23409,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1192,
+      "start_room": "driveway",
+      "failure_counts": {
+        "late_pickup": 4,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 23051,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1058,
+      "start_room": "salon",
+      "failure_counts": {
+        "late_pickup": 4,
+        "no_coin": 1
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20940,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 320,
+      "start_room": "kitchen",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30297,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1284,
+      "start_room": "basement",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 23251,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1129,
+      "start_room": "side yard",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 2
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30139,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1236,
+      "start_room": "recreation zone",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30667,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1406,
+      "start_room": "alley",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22897,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 992,
+      "start_room": "alley",
+      "failure_counts": {
+        "invalid_output_limit": 2,
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22931,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1008,
+      "start_room": "attic",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30772,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1443,
+      "start_room": "kitchenette",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30329,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1294,
+      "start_room": "cupboard",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30798,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1449,
+      "start_room": "closet",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 2
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 31030,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 1522,
+      "start_room": "steam room",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 2
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 32106,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1893,
+      "start_room": "cookhouse",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 30912,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 1490,
+      "start_room": "storage room",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 20981,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 5,
+      "source_line": 336,
+      "start_room": "side yard",
+      "failure_counts": {
+        "late_pickup": 3
+      },
+      "stratum": "late_pickup"
+    },
+    {
+      "task": "mapreader",
+      "seed": 22311,
+      "fold": "train",
+      "game_params": "maxDistanceApart=3",
+      "category": "mixed_success",
+      "k_rollouts": 8,
+      "success_count": 3,
+      "source_line": 794,
+      "start_room": "bathroom",
+      "failure_counts": {
+        "late_pickup": 3,
+        "no_coin": 2
+      },
+      "stratum": "late_pickup"
+    }
+  ],
+  "num_selected": 136
+}

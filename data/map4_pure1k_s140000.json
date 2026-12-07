@@ -1,0 +1,6007 @@
+{
+  "scanned": 4070,
+  "candidates": {
+    "mapreader": [
+      {
+        "task": "mapreader",
+        "seed": 140000,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140002,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140005,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140010,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140011,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140012,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140015,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140018,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140021,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140023,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140030,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140031,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140041,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140044,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140047,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140050,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140054,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140055,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140056,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140057,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140072,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140076,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140077,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140080,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140083,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140084,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140088,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140090,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140092,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140093,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140094,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140095,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140098,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140100,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140104,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140107,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140109,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140110,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140114,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140115,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140120,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140123,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140127,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140130,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140133,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140139,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140140,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140144,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140154,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140164,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140165,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140166,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140181,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140186,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140202,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140208,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140209,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140215,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140225,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140226,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140227,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140243,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140252,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140256,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140257,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140272,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140275,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140277,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140279,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140289,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140298,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140300,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140305,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140306,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140311,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140325,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140328,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140333,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140335,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140336,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140337,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140348,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140351,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140355,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140366,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140368,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140370,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140372,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140373,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140375,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140378,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140382,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140387,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140390,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140395,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140402,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140407,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140409,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140411,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140412,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140421,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140423,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140426,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140432,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140434,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140436,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140437,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140451,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140456,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140465,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140467,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140468,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140469,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140473,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140484,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140489,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140495,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140501,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140504,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140505,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140507,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140509,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140529,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140532,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140535,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140549,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140552,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140554,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140560,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140565,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140573,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140575,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140577,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140578,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140581,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140585,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140587,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140588,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140590,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140593,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140595,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140599,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140606,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140607,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140610,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140618,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140619,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140620,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140626,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140631,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140633,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140640,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140643,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140646,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140647,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140649,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140667,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140672,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140673,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140674,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140684,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140700,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140701,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140707,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140709,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140712,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140721,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140729,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140730,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140733,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140738,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140740,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140741,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140745,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140746,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140754,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140763,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140775,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140776,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140784,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140785,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140798,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140800,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140803,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140805,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140806,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140808,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140817,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140822,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140823,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140830,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140833,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140838,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140846,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140847,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140858,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140864,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140869,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140870,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140873,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140885,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140886,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140887,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140888,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140890,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140892,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140893,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140895,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140901,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140914,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140920,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140924,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140926,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140928,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140929,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140931,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140938,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140943,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140946,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140947,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140952,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140954,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140960,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140964,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140967,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140971,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140972,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140973,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140977,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140978,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140985,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140988,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140991,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140993,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 140995,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141002,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141012,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141016,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141023,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141024,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141029,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141032,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141040,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141044,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141048,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141050,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141051,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141053,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141054,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141057,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141062,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141064,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141066,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141067,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141076,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141082,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141083,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141084,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141085,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141092,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141102,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141105,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141109,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141111,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141115,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141116,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141117,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141138,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141139,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141142,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141143,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141146,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141150,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141152,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141153,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141157,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141165,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141167,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141176,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141186,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141194,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141198,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141203,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141208,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141225,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141228,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141233,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141236,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141239,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141243,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141260,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141263,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141270,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141271,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141277,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141286,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141292,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141293,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141299,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141302,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141304,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141310,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141312,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141314,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141321,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141323,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141326,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141329,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141335,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141336,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141337,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141340,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141342,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141354,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141355,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141362,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141369,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141370,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141371,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141372,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141373,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141381,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141382,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141398,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141415,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141417,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141430,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141434,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141442,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141444,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141449,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141452,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141453,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141455,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141458,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141462,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141463,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141464,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141469,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141470,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141472,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141474,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141484,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141486,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141495,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141498,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141500,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141503,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141504,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141506,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141511,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141517,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141518,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141521,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141526,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141529,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141533,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141537,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141540,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141545,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141546,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141548,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141556,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141562,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141574,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141585,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141589,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141591,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141592,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141595,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141604,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141607,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141610,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141617,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141620,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141624,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141631,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141633,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141640,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141642,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141649,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141653,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141656,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141661,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141664,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141665,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141680,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141682,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141683,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141685,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141689,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141690,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141695,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141697,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141700,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141701,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141702,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141704,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141706,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141709,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141714,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141717,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141731,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141733,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141734,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141737,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141740,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141746,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141773,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141774,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141776,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141784,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141785,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141786,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141790,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141795,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141823,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141832,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141839,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141844,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141856,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141859,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141860,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141862,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141866,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141867,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141869,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141871,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141876,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141878,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141882,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141887,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141888,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141893,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141897,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141906,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141907,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141908,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141910,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141912,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141913,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141914,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141917,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141918,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141922,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141929,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141933,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141934,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141935,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141942,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141943,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141947,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141949,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141951,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141964,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141968,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141969,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141975,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141980,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141986,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141991,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141997,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 141999,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142000,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142011,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142015,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142018,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142022,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142023,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142027,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142028,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142031,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142038,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142042,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142045,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142057,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142059,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142060,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142066,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142068,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142069,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142084,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142087,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142089,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142091,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142103,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142107,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142109,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142110,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142113,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142121,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142126,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142135,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142139,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142141,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142142,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142145,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142148,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142149,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142151,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142153,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142160,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142164,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142174,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142176,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142187,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142189,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142198,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142201,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142202,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142205,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142209,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142210,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142211,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142222,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142225,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142231,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142233,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142242,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142243,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142248,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142254,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142255,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142260,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142261,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142266,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142269,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142275,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142281,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142284,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142287,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142293,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142294,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142297,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142298,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142299,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142301,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142304,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142305,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142306,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142307,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142311,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142314,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142315,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142316,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142318,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142327,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142328,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142329,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142330,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142343,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142344,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142346,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142348,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142358,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142362,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142366,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142367,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142368,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142371,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142379,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142381,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142390,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142404,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142405,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142407,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142410,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142414,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142421,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142423,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142436,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142441,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142446,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142448,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142449,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142454,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142455,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142462,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142470,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142478,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142482,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142485,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142487,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142492,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142493,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142498,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142501,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142504,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142507,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142508,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142511,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142516,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142523,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142525,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142529,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142538,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142542,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142543,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142545,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142548,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142550,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142552,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142555,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142556,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142564,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142566,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142573,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142579,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142581,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142584,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142587,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142589,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142591,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142592,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142597,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142598,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142602,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142603,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142607,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142616,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142623,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142628,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142629,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142633,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142635,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142639,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142649,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142651,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142656,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142658,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142659,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142661,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142669,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142672,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142675,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142676,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142684,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142685,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142688,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142690,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142696,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142702,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142705,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142706,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142708,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142716,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142718,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142719,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142720,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142723,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142726,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142730,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142731,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142732,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142733,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142737,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142741,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142746,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142747,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142750,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142751,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142760,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142761,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142762,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142771,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142774,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142776,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142779,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142787,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142799,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142809,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142813,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142816,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142820,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142823,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142826,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142828,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142834,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142835,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142836,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142837,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142843,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142851,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142854,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142856,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142857,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142861,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142862,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142871,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142872,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142874,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142879,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142886,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142888,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142894,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142895,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142906,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142909,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142910,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142921,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142922,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142926,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142927,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142929,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142930,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142931,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142947,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142949,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142954,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142959,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142962,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142966,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142968,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142975,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142976,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142978,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142982,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142988,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142992,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142993,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142994,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142995,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 142999,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143000,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143001,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143003,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143006,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143007,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143008,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143013,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143014,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143015,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143019,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143020,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143023,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143028,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143033,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143036,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143045,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143047,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143053,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143060,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143061,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143062,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143065,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143074,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143078,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143083,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143084,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143095,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143097,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143100,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143101,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143102,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143106,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143107,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143111,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143113,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143125,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143140,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143145,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143147,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143150,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143156,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143167,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143172,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143176,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143179,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143182,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143183,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143187,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143189,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143191,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143192,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143193,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143196,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143203,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143204,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143206,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143209,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143211,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143218,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143220,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143222,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143232,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143237,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143247,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143249,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143255,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143258,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143261,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143262,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143264,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143265,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143266,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143269,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143272,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143285,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143292,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143293,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143298,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143304,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143309,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143310,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143311,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143313,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143314,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143317,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143321,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143324,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143326,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143327,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143334,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143335,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143338,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143340,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143350,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143354,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143361,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143363,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143366,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143369,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143374,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143377,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143386,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143389,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143393,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143395,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143396,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143397,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143401,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143405,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143407,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143411,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143412,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143414,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143415,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143416,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143420,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143421,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143425,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143432,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143441,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143442,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143443,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143450,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143457,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143461,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143470,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143474,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143476,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143484,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143486,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143489,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143498,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143504,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143511,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143519,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143526,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143528,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143529,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143535,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143536,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143538,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143539,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143541,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143543,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143547,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143548,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143556,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143557,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143559,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143564,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143568,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143575,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143580,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143581,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143582,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143584,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143589,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143592,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143593,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143598,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143606,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143609,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143612,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143613,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143618,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143619,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143622,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143626,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143633,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143634,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143635,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143639,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143646,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143647,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143649,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143665,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143668,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143675,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143682,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143691,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143693,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143695,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143700,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143704,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143705,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143706,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143707,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143708,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143712,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143715,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143716,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143726,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143732,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143737,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143749,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143750,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143754,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143760,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143761,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143766,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143774,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143775,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143780,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143782,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143784,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143789,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143792,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143794,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143801,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143804,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143815,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143819,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143824,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143825,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143827,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143828,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143829,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143831,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143835,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143841,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143842,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143844,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143849,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143854,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143855,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143866,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143871,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143877,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143882,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143888,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143890,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143894,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143896,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143897,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143903,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143910,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143914,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143916,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143920,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143922,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143929,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143930,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143936,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143940,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143942,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143950,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143953,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143955,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143956,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143959,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143961,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143965,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143969,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143975,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143977,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143982,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143986,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143990,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143994,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 143997,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144006,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144007,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144010,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144011,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144023,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144025,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144030,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144037,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144038,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144042,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144044,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144051,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144056,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144060,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144061,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144067,
+        "hop": 4,
+        "optimal_steps": 11
+      },
+      {
+        "task": "mapreader",
+        "seed": 144069,
+        "hop": 4,
+        "optimal_steps": 11
+      }
+    ]
+  }
+}

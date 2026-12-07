@@ -1,0 +1,11479 @@
+{
+  "summary": {
+    "sorting": {
+      "mined": 1200,
+      "categories": {
+        "all_optimal": 1139,
+        "mixed_optimal": 6,
+        "mixed_success": 55
+      },
+      "hard_fail_or_mixed": 55,
+      "hard_plus_suboptimal": 61
+    },
+    "mapreader": {
+      "mined": 1200,
+      "categories": {
+        "all_optimal": 983,
+        "mixed_success": 197,
+        "all_fail": 7,
+        "mixed_optimal": 13
+      },
+      "hard_fail_or_mixed": 204,
+      "hard_plus_suboptimal": 217
+    }
+  },
+  "num_selected": 278,
+  "seeds": [
+    {
+      "task": "sorting",
+      "seed": 62837,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 63252,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 65252,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        2,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 65837,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        4,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 66337,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        8,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 67052,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        2
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 68137,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        7,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 69537,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        4,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 69937,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.8,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 73952,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 9,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 64328,
+      "gold_len": 8,
+      "optimal_steps": 8,
+      "risk_score": 8,
+      "tags": [
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        8,
+        8,
+        8,
+        6,
+        8,
+        8
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59851,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 7,
+      "tags": [
+        "single_vs_multi_digit",
+        "many_items",
+        "five_items",
+        "close_ratio",
+        "unitless"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        2,
+        10,
+        10,
+        2,
+        2
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 58713,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        4,
+        4,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59013,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        4,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60013,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        4,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60213,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        4,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 61113,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        4,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 63413,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        4,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 64213,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        7,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 64713,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 66213,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        4,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 67213,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        4,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 68013,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 68413,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        4,
+        4,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 68513,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        4,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 68813,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        4,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 70213,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        7,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 71313,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 71613,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        4,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 72113,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        4,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 72313,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        4,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 72613,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        4,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 72813,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        4,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 73513,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        4,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 73613,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        4,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 74913,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        4,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 75613,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        6,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 75713,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 76013,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 77013,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 14,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        4,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 58069,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        2,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 58669,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        7,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 58944,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 58961,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59008,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        2,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59136,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        4,
+        2,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59238,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        6,
+        6,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59317,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        4,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59371,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        4,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 59471,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60336,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        8,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60340,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        4,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60371,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        4
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60608,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        6,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60617,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        4,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60636,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        2,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60640,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        4,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60669,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        4,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60720,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        2
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60736,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "three_units",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        -1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        2,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "sorting",
+      "seed": 60874,
+      "gold_len": 10,
+      "optimal_steps": 10,
+      "risk_score": 12,
+      "tags": [
+        "cross_unit",
+        "single_vs_multi_digit",
+        "duplicate_noun",
+        "many_items",
+        "five_items",
+        "close_ratio"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "fold": "train",
+      "game_params": ""
+    },
+    {
+      "task": "mapreader",
+      "seed": 58015,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58042,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58050,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58060,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58070,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58080,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58081,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58139,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58165,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58170,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58179,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58183,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "all_fail",
+      "success_count": 0,
+      "optimal_count": 0,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58186,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        10,
+        10,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58192,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58194,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58199,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58224,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58234,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58248,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58254,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58357,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 1,
+      "optimal_count": 1,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58365,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58381,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58382,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58396,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58427,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58456,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58480,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58481,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58493,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58527,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58547,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58573,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58597,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58599,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58600,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58601,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "all_fail",
+      "success_count": 0,
+      "optimal_count": 0,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58604,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.0,
+        1.0,
+        0.5,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        10,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58609,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58646,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 1,
+      "optimal_count": 1,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58652,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58664,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58731,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58738,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58755,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58771,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "all_fail",
+      "success_count": 0,
+      "optimal_count": 0,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58789,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58827,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58842,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58850,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58869,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58876,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58886,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58898,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58918,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58923,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58927,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58938,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58945,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        5
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58991,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58992,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 58999,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59004,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59022,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59038,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59047,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59067,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59100,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59107,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59117,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59212,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59223,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59263,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59273,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59274,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59296,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59306,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59309,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59314,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59402,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59404,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59430,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59433,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 1,
+      "optimal_count": 1,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59440,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59455,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59456,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59477,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59485,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59504,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59509,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59514,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59527,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        10,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59535,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "all_fail",
+      "success_count": 0,
+      "optimal_count": 0,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59542,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59543,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        4,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        3,
+        3,
+        0,
+        5,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59587,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59610,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59612,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59671,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59677,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59723,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59737,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59757,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59767,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59769,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59813,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59833,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59839,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59842,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 1,
+      "optimal_count": 1,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59863,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59871,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        10,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59873,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59877,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59913,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 59950,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60040,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60075,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60079,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        5,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60098,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60130,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60167,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 1,
+      "optimal_count": 1,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60174,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60198,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60202,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60204,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        0.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60212,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60218,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60240,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60241,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60256,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60297,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60313,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60322,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60329,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60340,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60344,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60350,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        4,
+        6,
+        9,
+        9,
+        7
+      ],
+      "invalid_counts": [
+        0,
+        3,
+        3,
+        0,
+        0,
+        3
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60359,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60376,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60396,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60412,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60424,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60446,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        10,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60488,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60503,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60510,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "all_fail",
+      "success_count": 0,
+      "optimal_count": 0,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60514,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60531,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60534,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60564,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60579,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60723,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60729,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60758,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60795,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60820,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60857,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        10,
+        10,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60897,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "all_fail",
+      "success_count": 0,
+      "optimal_count": 0,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60903,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60911,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60912,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60924,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60940,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60955,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60964,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60972,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60980,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 60989,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        10,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61039,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61048,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61055,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61058,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61060,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 1,
+      "optimal_count": 1,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        9,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61077,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61085,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61087,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61093,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61104,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61120,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "all_fail",
+      "success_count": 0,
+      "optimal_count": 0,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61126,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61175,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61177,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61180,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_optimal",
+      "success_count": 6,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61211,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61222,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61233,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61246,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61254,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61264,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61273,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61333,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61347,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61368,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61374,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61404,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61406,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 2,
+      "optimal_count": 2,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        10,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61410,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61413,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61429,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61432,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61470,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61475,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61482,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61488,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61492,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61504,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61507,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61519,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61520,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61556,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 3,
+      "optimal_count": 3,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "steps": [
+        10,
+        9,
+        9,
+        10,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61563,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        10,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61589,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 1,
+      "optimal_count": 1,
+      "k_rollouts": 6,
+      "scores": [
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        10,
+        10,
+        10,
+        9,
+        10,
+        10
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61593,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61632,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        9,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61634,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61682,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 5,
+      "optimal_count": 5,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    },
+    {
+      "task": "mapreader",
+      "seed": 61689,
+      "gold_len": 11,
+      "optimal_steps": 9,
+      "risk_score": 1,
+      "tags": [
+        "3_hop"
+      ],
+      "category": "mixed_success",
+      "success_count": 4,
+      "optimal_count": 4,
+      "k_rollouts": 6,
+      "scores": [
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "steps": [
+        9,
+        10,
+        9,
+        10,
+        9,
+        9
+      ],
+      "invalid_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fold": "train",
+      "game_params": "maxDistanceApart=3"
+    }
+  ]
+}
